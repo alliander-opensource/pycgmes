@@ -3,6 +3,7 @@ SPDX-FileCopyrightText: 2023 Alliander
 
 SPDX-License-Identifier: Apache-2.0
 -->
+PyCGMES has been retired and is no longer actively developed.
 
 # PyCGMES
 
